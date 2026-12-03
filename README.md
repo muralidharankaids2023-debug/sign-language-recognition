@@ -87,7 +87,3 @@ Notes
 ---
 
 ---
-
-Contact
-
-For any questions or suggestions, feel free to contact me at (monzerkoukou@gmail.com).
